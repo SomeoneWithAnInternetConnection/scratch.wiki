@@ -4,6 +4,7 @@ So, it looks like the list of noteworthy changes this week is:
 * Menu entry swapper (Xrio)
 * Overhauled xp tracker UI (seth) <https://github.com/runelite/runelite/pull/507>
 * ~~Loot helper~~ Highlight right click menu entries with high values/ground item highlights (devDennis) <https://github.com/runelite/runelite/pull/926>
+
 * Minimap hiding on resized (Blizik) <https://github.com/runelite/runelite/pull/927>
 * Regen meter (Zimaya/Abex) <https://github.com/runelite/runelite/pull/823> <https://github.com/runelite/runelite/pull/923>
 * Wiki pages for various plugins! (Josharoo) <https://github.com/runelite/runelite/wiki>
